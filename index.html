@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulse Daily | 全球新闻速览</title>
+  <meta name="description" content="一个现代化的新闻网站首页，聚合头条、商业、科技、文化与体育资讯。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">May 09, 2026</p>
+        <h1>Pulse Daily</h1>
+      </div>
+      <nav class="top-nav" aria-label="主导航">
+        <a href="#top-story">头条</a>
+        <a href="#latest">最新</a>
+        <a href="#sections">栏目</a>
+        <a href="#briefs">快讯</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="切换导航菜单">菜单</button>
+    </header>
+
+    <main>
+      <section class="hero-grid" id="top-story">
+        <article class="top-story">
+          <span class="tag">今日头条</span>
+          <h2>全球城市竞逐零碳交通，公共出行系统迎来十年最大升级窗口</h2>
+          <p>
+            多个大型都市宣布扩大轨道、公交与低排放街区投资。政策、资本与市民参与度同步升温，
+            让“可持续通勤”从口号变成可衡量的生活指标。
+          </p>
+          <a class="cta-link" href="#latest">查看完整报道</a>
+        </article>
+
+        <aside class="market-panel">
+          <p class="eyebrow">热点观察</p>
+          <ul>
+            <li><strong>科技</strong><span>生成式工具加速进入企业协作链路</span></li>
+            <li><strong>商业</strong><span>亚洲消费市场持续回暖，品牌争夺线下体验</span></li>
+            <li><strong>体育</strong><span>国际赛事转播进一步拥抱多视角互动观看</span></li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="latest-section" id="latest">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Latest Stories</p>
+            <h3>最新报道</h3>
+          </div>
+          <label class="search-bar">
+            <span class="visually-hidden">搜索新闻</span>
+            <input id="news-search" type="search" placeholder="搜索科技、商业、文化..." />
+          </label>
+        </div>
+
+        <div class="news-grid" id="news-grid">
+          <article class="news-card" data-category="科技">
+            <span class="card-tag">科技</span>
+            <h4>AI 助手正在重塑中小团队的工作流，从文档到客服全面提效</h4>
+            <p>企业开始把自动化能力嵌入日常工具栈，重点转向安全治理与可审计流程。</p>
+          </article>
+          <article class="news-card" data-category="商业">
+            <span class="card-tag">商业</span>
+            <h4>新零售门店回归社区，品牌用更小空间打造更高密度体验</h4>
+            <p>从咖啡到家电，线下门店被重新定义为体验中心、交付点和内容场景。</p>
+          </article>
+          <article class="news-card" data-category="文化">
+            <span class="card-tag">文化</span>
+            <h4>城市夜间艺术节带动文旅消费，沉浸式展演成假日热门选择</h4>
+            <p>文化活动与商业街区联动，让公共空间在晚间拥有更长的叙事时间。</p>
+          </article>
+          <article class="news-card" data-category="体育">
+            <span class="card-tag">体育</span>
+            <h4>智能训练与数据追踪普及，基层运动社群迎来新的增长周期</h4>
+            <p>可穿戴设备与教练平台结合后，普通爱好者也能获得接近职业化的反馈。</p>
+          </article>
+          <article class="news-card" data-category="世界">
+            <span class="card-tag">世界</span>
+            <h4>区域合作关注能源安全与物流效率，港口和铁路成为新焦点</h4>
+            <p>跨境基础设施投资带动供应链恢复弹性，也带来新的地缘协作机会。</p>
+          </article>
+          <article class="news-card" data-category="生活">
+            <span class="card-tag">生活</span>
+            <h4>居家健康与轻运动趋势延续，消费者偏好长期可坚持的习惯设计</h4>
+            <p>从智能健身镜到营养订阅服务，产品正在从“冲刺型”转向“陪伴型”。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="sections-strip" id="sections">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Sections</p>
+            <h3>栏目导航</h3>
+          </div>
+        </div>
+        <div class="sections-grid">
+          <article>
+            <h4>商业</h4>
+            <p>品牌战略、消费变化、全球公司与市场信号。</p>
+          </article>
+          <article>
+            <h4>科技</h4>
+            <p>人工智能、产品创新、开发者生态与数字基础设施。</p>
+          </article>
+          <article>
+            <h4>世界</h4>
+            <p>国际合作、城市发展、交通网络与可持续议题。</p>
+          </article>
+          <article>
+            <h4>文化</h4>
+            <p>艺术、设计、媒体趋势与城市公共生活方式。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="briefs-section" id="briefs">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Quick Briefs</p>
+            <h3>热门快讯</h3>
+          </div>
+        </div>
+        <div class="briefs-list">
+          <article>
+            <time datetime="2026-05-09T08:30">08:30</time>
+            <p>多地宣布推进数字政务服务整合，简化企业开办与跨区域办事流程。</p>
+          </article>
+          <article>
+            <time datetime="2026-05-09T10:10">10:10</time>
+            <p>文旅平台数据显示，短途周末出行热度上升，周边城市酒店预订走高。</p>
+          </article>
+          <article>
+            <time datetime="2026-05-09T14:45">14:45</time>
+            <p>开发者社区持续关注轻量化前端架构，静态部署与边缘分发方案更受欢迎。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
